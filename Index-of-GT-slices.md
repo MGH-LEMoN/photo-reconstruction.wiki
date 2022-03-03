@@ -4,9 +4,7 @@ Like I said: I did this manually (via visual inspection), and should be 100% rel
 
 Use this for the reconstruction (to compute the index of the initial slice) and to transfer the labels from the hard-merged-manual. 
 
-Cheers,
-
-/E
+`Source: /cluster/vive/UW_photo_recon/recons/results_Henry/Results_hard/*/*_hard_manualLabel_merged.mgz`
 
 * `17-0333 - 20`
 * `18-0086 - 21`
