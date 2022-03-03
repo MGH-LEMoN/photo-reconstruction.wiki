@@ -1,10 +1,10 @@
-Anyway, here’s the magic table. Padding is NOT included. Indices are 1-based (Matlab style). Index 1 is always the most anterior slice, as usual. 
+Anyway, here’s the magic table. Padding is NOT included. Indices are 1-based (Matlab style). <ins> Index 1 is always the most anterior slice </ins>, as usual.
 
 Like I said: I did this manually (via visual inspection), and should be 100% reliable.
 
 Use this for the reconstruction (to compute the index of the initial slice) and to transfer the labels from the hard-merged-manual. 
 
-`**Source**: /cluster/vive/UW_photo_recon/recons/results_Henry/Results_hard/*/*_hard_manualLabel_merged.mgz`
+**Source**: `/cluster/vive/UW_photo_recon/recons/results_Henry/Results_hard/*/*_hard_manualLabel_merged.mgz`
 
 * `17-0333 - 20`
 * `18-0086 - 21`
