@@ -33,3 +33,6 @@ Use this for the reconstruction (to compute the index of the initial slice) and 
 * `19-0100 - 19`
 * `19-0138 - 21`
 * `19-0148 - 22`
+
+The aforementioned manual indexing can also be verified by running `make gt_slice_idx`.
+NOTE: The indices from python are smaller by a value of 1 (due to 0-indexing).
