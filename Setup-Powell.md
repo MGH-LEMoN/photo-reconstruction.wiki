@@ -2,10 +2,9 @@
 #!/bin/bash
 
 mkdir test && cd test
-git clone https://github.com/hvgazula/photo-reconstruction
+git clone -b powell https://github.com/hvgazula/photo-reconstruction
 
-cd photo-reconstruction && git checkout powell
-export PYTHONPATH=`pwd` && echo $PYTHONPATH
+cd photo-reconstruction && export PYTHONPATH=`pwd` && echo $PYTHONPATH
 
 /usr/bin/python3 -m venv ../powell-venv
 source ../powell-venv/bin/activate
