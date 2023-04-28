@@ -12,7 +12,11 @@ Python Environment:
 * Option 2. Source my environment- `source /space/calico_001/users/Harsha/venvs/recon-venv/bin/activate`
 * Option 3: Source freesurfer `source /usr/local/freesurfer/nmr-dev-env-bash`
 
-NOTE: If you source freesurfer, use `fspython` instead of `python` wherever appropriate.
+NOTE 01: If you source freesurfer, use `fspython` instead of `python` wherever appropriate.
+
+NOTE 02 (important): Before running this project, please add the project directory to the `PYTHONPATH` environment variable as follows:
+
+`export PYTHONPATH=/space/calico/1/users/Harsha/photo-reconstruction`
 
 _Directory Structure:_ (followed by a description of contents)
 
