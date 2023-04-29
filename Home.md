@@ -30,6 +30,22 @@ _Directory Structure:_ (followed by a description of contents)
 > _**ext**_ - External modules used in the project
 * _lab2im_ - `utils.py` is an exact copy of lab2im/utils.py from SynthSeg. Some functions that are dependent on tensorflow/keras have been commented out.
 
+
+> _**init.sh**_ - Shell script to setup the project in your home directory
+
+> _**trash**_ - I often maintain a `trash` directory in every project to avoid accidents.
+
+> _**photo_reconstruction**_
+* _LBFGS.py_ - Optimizer for the reconstruction model.
+* _versatile_reg_network.py_ - Pytorch model with reconstruction objective
+
+> _**requirements.txt**_ - Requirements file for building the environment
+
+> _**results**_
+* _hcp-results-20220912_ - The most up-to-date results from the HCP simulation.
+* _uw_gt_map.csv_ - Index of the ground truth slice for UW data (1-indexing for MATLAB). For more information, please refer to [this page](https://github.com/MGH-LEMoN/photo-reconstruction/wiki/Index-of-GT-slices)
+* _output_gt_slice_idx_hard.txt_ - Index of the ground truth slice for UW data (0-indexing for Python)
+
 > _**scripts**_
 * _3d_photo_reconstruction.py_ - A local copy* of [mri_3d_photo_recon](https://github.com/freesurfer/freesurfer/blob/dev/mri_3d_photo_recon/mri_3d_photo_recon) but with extra flags to simulate various skips. *Currently, this script is lagging `mri_3d_photo_recon` (but not too far behind).
 * _hcp_replicate_photos.py_ - Script to simulate the HCP experiment. Please take a look at experiment 1 in the paper for more information
@@ -37,14 +53,7 @@ _Directory Structure:_ (followed by a description of contents)
 *  _fig-recon-error.ipynb_ - This notebook is a modified copy of the plotting function from _hcp_registration_error.py_ to plot the final figure used in the manuscript.
 * _*.m_ - For information on the Matlab scripts, please talk to Eugenio. He can explain them better.
 
-> _**init.sh**_ - Shell script to setup the project in your home directory
-
-> _**trash**_ - I often maintain a `trash` directory in every project to avoid accidents.
-
-> _**results**_
-* _hcp-results-20220912_ - The most up-to-date results from the HCP simulation.
-* _uw_gt_map.csv_ - Index of the ground truth slice for UW data (1-indexing for MATLAB). For more information, please refer to [this page](https://github.com/MGH-LEMoN/photo-reconstruction/wiki/Index-of-GT-slices)
-* _output_gt_slice_idx_hard.txt_ - Index of the ground truth slice for UW data (0-indexing for Python)
+> _**submit.sh**_ - SLURM submission script
 
 
 
